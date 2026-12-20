@@ -25,4 +25,4 @@ export const installOptions: InstallOption[] = [
   },
 ];
 
-export const releaseLine = ["v0.0.5-beta", "Apple Silicon", "Windows x64", "Free"];
+export const releaseLine = ["v0.0.6-beta", "Apple Silicon", "Windows x64", "Free"];

@@ -5,7 +5,7 @@ export const faqs = [
   },
   {
     question: "Which platforms?",
-    answer: "macOS on Apple Silicon and Windows x64. The current version is 0.0.5-beta.",
+    answer: "macOS on Apple Silicon and Windows x64. The current version is 0.0.6-beta.",
   },
   {
     question: "Do my notes leave my computer?",
