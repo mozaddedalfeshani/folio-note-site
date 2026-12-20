@@ -14,14 +14,14 @@ export const installOptions: InstallOption[] = [
     label: "macOS",
     shell: "Terminal",
     prompt: "~ %",
-    command: "curl -fsSL https://assetsbox.ababilx.com/folio-note/install.sh | bash",
+    command: "curl -fsSL https://folio.ababilx.com/install.sh | bash",
   },
   {
     os: "windows",
     label: "Windows",
     shell: "PowerShell",
     prompt: "PS C:\\>",
-    command: "irm https://assetsbox.ababilx.com/folio-note/install.ps1 | iex",
+    command: "irm https://folio.ababilx.com/install.ps1 | iex",
   },
 ];
 

@@ -129,6 +129,36 @@
   }
 }
 
+@keyframes shimmer-sweep {
+  from {
+    transform: translateX(-120%) skewX(-18deg);
+  }
+  to {
+    transform: translateX(460%) skewX(-18deg);
+  }
+}
+
+.shimmer-sweep {
+  position: absolute;
+  inset-block: -10%;
+  left: 0;
+  z-index: 20;
+  width: 30%;
+  pointer-events: none;
+  background: linear-gradient(
+    100deg,
+    transparent,
+    rgb(255 255 255 / 0.5) 40%,
+    color-mix(in oklab, var(--peach) 45%, transparent) 60%,
+    transparent
+  );
+  filter: blur(10px);
+  mix-blend-mode: screen;
+  will-change: transform;
+  transform: translateX(-120%) skewX(-18deg);
+  animation: shimmer-sweep 0.8s cubic-bezier(0.22, 1, 0.36, 1) forwards;
+}
+
 .marquee-track {
   animation: marquee-scroll 40s linear infinite;
 }
@@ -145,5 +175,8 @@
   .marquee-track,
   .terminal-caret {
     animation: none;
+  }
+  .shimmer-sweep {
+    display: none;
   }
 }

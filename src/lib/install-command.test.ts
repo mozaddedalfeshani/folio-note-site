@@ -6,7 +6,7 @@ describe("installCommandFor", () => {
     const install = installCommandFor("macos");
     expect(install.shell).toBe("Terminal");
     expect(install.command).toBe(
-      "curl -fsSL https://assetsbox.ababilx.com/folio-note/install.sh | bash",
+      "curl -fsSL https://folio.ababilx.com/install.sh | bash",
     );
   });
 
@@ -14,7 +14,7 @@ describe("installCommandFor", () => {
     const install = installCommandFor("windows");
     expect(install.shell).toBe("PowerShell");
     expect(install.command).toBe(
-      "irm https://assetsbox.ababilx.com/folio-note/install.ps1 | iex",
+      "irm https://folio.ababilx.com/install.ps1 | iex",
     );
   });
 });

@@ -5,12 +5,13 @@ import { cn } from "@/lib/utils";
 type PairImagesProps = {
   images: FeatureImage[];
   activeIndex: number;
+  switchCount: number;
 };
 
 const incomingClass = "z-10 translate-y-0 scale-100 opacity-100 delay-0 duration-[600ms]";
 const outgoingClass = "pointer-events-none z-0 translate-y-2 scale-[1.02] opacity-0 delay-300 duration-500";
 
-export function PairImages({ images, activeIndex }: PairImagesProps) {
+export function PairImages({ images, activeIndex, switchCount }: PairImagesProps) {
   return (
     <div className="relative mx-auto aspect-[2560/1640] w-[min(100%,1400px,calc((100svh-22rem)*1.56))] lg:w-[min(100%,1400px,calc(80svh*1.56))]">
       {images.map((image, index) => {
@@ -31,6 +32,9 @@ export function PairImages({ images, activeIndex }: PairImagesProps) {
           />
         );
       })}
+      <span aria-hidden className="pointer-events-none absolute inset-0 z-20 overflow-hidden rounded-[10px]">
+        {switchCount > 0 ? <span key={switchCount} className="shimmer-sweep" /> : null}
+      </span>
     </div>
   );
 }

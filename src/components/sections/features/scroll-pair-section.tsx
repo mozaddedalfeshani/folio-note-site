@@ -26,12 +26,16 @@ export function ScrollPairSection({ feature, isReversed, fallback }: ScrollPairS
   const lenis = useLenis();
   const prefersReducedMotion = useReducedMotion();
   const [activeIndex, setActiveIndex] = useState(0);
+  const [switchCount, setSwitchCount] = useState(0);
   const { scrollYProgress } = useScroll({ target: sectionRef, offset: ["start start", "end end"] });
   const stageScale = useTransform(scrollYProgress, breathingScale);
   const shotCount = feature.images.length;
 
   useMotionValueEvent(scrollYProgress, "change", (progress) => {
-    setActiveIndex(stepIndexForProgress(progress, shotCount));
+    const nextIndex = stepIndexForProgress(progress, shotCount);
+    if (nextIndex === activeIndex) return;
+    setActiveIndex(nextIndex);
+    setSwitchCount((count) => count + 1);
   });
 
   function scrollToShot(index: number) {
@@ -60,7 +64,7 @@ export function ScrollPairSection({ feature, isReversed, fallback }: ScrollPairS
             <PairIndicator images={feature.images} activeIndex={activeIndex} onSelect={scrollToShot} />
           </div>
           <m.div style={{ scale: stageScale }} className="min-w-0 flex-1">
-            <PairImages images={feature.images} activeIndex={activeIndex} />
+            <PairImages images={feature.images} activeIndex={activeIndex} switchCount={switchCount} />
           </m.div>
         </div>
       </div>
