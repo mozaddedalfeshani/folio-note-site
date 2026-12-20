@@ -24,7 +24,7 @@ export function Privacy() {
           </ul>
         </div>
         <Reveal delay={0.1} className="mx-auto w-full max-w-sm">
-          <figure className="overflow-hidden rounded-3xl border border-white/10 shadow-float">
+          <figure className="overflow-hidden rounded-[16px] border border-white/10 shadow-float">
             <Image
               src="/people/offline-train.jpg"
               alt="A person writing notes on a laptop on a train, with no internet"

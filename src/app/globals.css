@@ -99,7 +99,7 @@
     overscroll-behavior: none;
   }
   html {
-    @apply scroll-smooth font-sans;
+    @apply font-sans;
     scroll-padding-top: 5rem;
   }
   body {
@@ -142,9 +142,6 @@
 }
 
 @media (prefers-reduced-motion: reduce) {
-  html {
-    scroll-behavior: auto;
-  }
   .marquee-track,
   .terminal-caret {
     animation: none;

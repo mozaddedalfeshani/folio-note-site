@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import { Bricolage_Grotesque, Inter, Instrument_Serif, JetBrains_Mono } from "next/font/google";
+import { SmoothScroll } from "@/components/smooth-scroll";
 import { Toaster } from "@/components/ui/sonner";
 import "./globals.css";
 
@@ -70,7 +71,7 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
   return (
     <html lang="en" className={`${fontVariables} antialiased`}>
       <body className="min-h-full">
-        {children}
+        <SmoothScroll>{children}</SmoothScroll>
         <Toaster theme="light" position="bottom-center" />
       </body>
     </html>

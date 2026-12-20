@@ -18,8 +18,8 @@ export function Pillars() {
           return (
             <li key={pillar.title}>
               <Reveal delay={index * 0.08} className="h-full">
-                <div className="h-full rounded-2xl border border-border bg-card p-4 transition sm:rounded-3xl sm:p-6 hover:-translate-y-1 hover:shadow-card motion-reduce:hover:translate-y-0">
-                  <span className="flex size-9 items-center justify-center rounded-xl bg-peach-soft text-peach-text sm:size-11 sm:rounded-2xl">
+                <div className="h-full rounded-[16px] border border-border bg-card p-4 transition sm:p-6 hover:-translate-y-1 hover:shadow-card motion-reduce:hover:translate-y-0">
+                  <span className="flex size-9 items-center justify-center rounded-xl bg-peach-soft text-peach-text sm:size-11">
                     <Icon className="size-5" />
                   </span>
                   <h3 className="mt-3 font-display text-base font-bold sm:mt-5 sm:text-xl">{pillar.title}</h3>

@@ -13,7 +13,7 @@ export function Agents() {
             {agents.map((agent, index) => (
               <li key={agent.name}>
                 <Reveal delay={index * 0.08}>
-                  <div className="rounded-2xl border border-border bg-card p-5 transition hover:-translate-y-0.5 hover:shadow-card motion-reduce:hover:translate-y-0">
+                  <div className="rounded-[16px] border border-border bg-card p-5 transition hover:-translate-y-0.5 hover:shadow-card motion-reduce:hover:translate-y-0">
                     <div className="flex items-center justify-between gap-3">
                       <h3 className="font-display text-xl font-bold">{agent.name}</h3>
                       <span className="rounded-full bg-mist px-2.5 py-0.5 text-xs font-semibold text-ink">{agent.tag}</span>

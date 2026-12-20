@@ -12,7 +12,7 @@ export function WindowFrame({ children, title, showChrome = true, className }: W
   return (
     <div
       className={cn(
-        "overflow-hidden rounded-2xl border border-white/10 bg-ink-soft shadow-float",
+        "overflow-hidden rounded-[16px] border border-white/10 bg-ink-soft shadow-float",
         className,
       )}
     >

@@ -20,7 +20,7 @@ export function InstallTerminal({ className }: { className?: string }) {
 
   return (
     <div className={cn("w-full max-w-3xl", className)}>
-      <div className="overflow-hidden rounded-2xl border border-white/10 bg-terminal text-left shadow-float">
+      <div className="overflow-hidden rounded-[16px] border border-white/10 bg-terminal text-left shadow-float">
         <div className="flex items-center gap-3 border-b border-white/10 px-3 py-2.5 sm:px-4">
           <span className="hidden sm:flex">
             <TrafficLights />
